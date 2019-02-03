@@ -37,6 +37,24 @@ The box will be placed on the conveyor belt. It will take the box to the pick up
 
 [Video for this model](https://www.youtube.com/watch?v=erUG6csqrmg)
 
+### Sorting machine based on rotating container
+In this model the boxes are placed on the conveyor, the boxes will move towards the container and will fall into the container.
+
+#### Components required for this solution
+|Sr. No| Components|
+|1.| Arduino Board|
+|2.| IR sensors|
+|3.| DC Motors|
+|4.| Servo Motor|
+|5.| Clamps|
+|6.| Switches, Wires, Screws |
+|7.| Conveyor belt|
+
+#### Working principle
+Box is placed on the conveyor belt which moves with the help of DC motors. Belt will take the box into the sensing area. After sensing, box moves further. Containers are rotating with the help of a servo motor. Container gets align with the conveyor belt and the box falls into the respective container. All the programming is done and stored in arduino board.
+
+[Video for this model](https://www.youtube.com/watch?v=F_4-iwNcRfU)
+
 
 
 
