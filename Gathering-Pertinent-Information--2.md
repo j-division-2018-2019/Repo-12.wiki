@@ -12,3 +12,6 @@ In this type of model the box will fall on a rotating arm. The arm releases the 
 |6.| Clamps|
 |7.| Screws, Wires, Switches|
 
+#### Working Principle
+
+
