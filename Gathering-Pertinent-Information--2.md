@@ -33,7 +33,7 @@ In this model the box is picked from the conveyor belt and taken in front of the
 |8.| Clamps|
   
 #### Working Principle
-The box will be placed on the conveyor belt. It will take the box to the pick up area. The conveyor belt is moved with the help of DC motors. The box is picked and taken in front of the sensor. It is done by a robotic arm which moves with a help of servo motor. After sensing, the box is placed into its respective container. All the programming is done and stored in arduino.
+The box will be placed on the conveyor belt. It will take the box to the pick up area. The conveyor belt is moved with the help of DC motors. The box is picked and taken in front of the sensor. It is done by a robotic arm which moves with a help of servo motor. After sensing, the box is placed into its respective container. All the programming is done and stored in arduino.[3]
 
 [Video for this model](https://www.youtube.com/watch?v=erUG6csqrmg)
 
@@ -51,9 +51,11 @@ In this model the boxes are placed on the conveyor, the boxes will move towards 
 |7.| Conveyor belt|
 
 #### Working principle
-Box is placed on the conveyor belt which moves with the help of DC motors. Belt will take the box into the sensing area. After sensing, box moves further. Containers are rotating with the help of a servo motor. Container gets align with the conveyor belt and the box falls into the respective container. All the programming is done and stored in arduino board.
+Box is placed on the conveyor belt which moves with the help of DC motors. Belt will take the box into the sensing area. After sensing, box moves further. Containers are rotating with the help of a servo motor. Container gets align with the conveyor belt and the box falls into the respective container. All the programming is done and stored in arduino board.[4]
 
 [Video for this model](https://www.youtube.com/watch?v=F_4-iwNcRfU)
+
+
 
 
 
