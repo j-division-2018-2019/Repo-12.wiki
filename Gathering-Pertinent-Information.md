@@ -28,7 +28,6 @@ In this type of model the box moves into the sensing area through a conveyor bel
 #### Working principle 
 The box will be placed on the conveyor belt. The belt will be moved using DC motors which will stop when the box moves under the Sensors, after sensing, the belt moves further. There will be containers placed besides the conveyor belt to collect the boxes. Servo motors are used to operate the arms, arms will push the box into their respective container. Program is stored into the arduino board which will control all these processes.[1]
 
-#### Referecce
-[1]. Model prepared by: 
+
 
 
