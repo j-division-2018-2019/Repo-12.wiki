@@ -19,14 +19,17 @@ Goals|Stability|Safety|Automation|User Friendly|Score
 ## Prioritized Objective List
                                                  List of objectives
 Sl.no|Objective
-----|------
+----|--------
 1|Stability
 2|Safety
 3|Automation
 4|User Friendly       
 
-1	The product should cost approx. Rs 4000		*	
-2	It should be able sense and sort boxes based on shapes and colour.	*		
-3	It should sort 2 shapes and 2 colours		*			
-5	The size should be 2ftx2ftx3ft
+## List of Constraints
+                                                 List of constraints
+Sl.no|Constraints
+----|------
+1|The product should cost approx. Rs 4000			
+2|It should sort 2 shapes and 2 colours			
+3|The size should be 2ftx2ftx3ft
     
