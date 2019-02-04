@@ -37,4 +37,7 @@ Sl.no|Constraints
                                                  List of functions
 Sl.no|Functions
 ----|------
+1|Yes, it should make a buzzing sound after every box			
+2|The boxes should be placed in respective colour containers			
+3|No, a display is not required but a buzzer would be good.
     
