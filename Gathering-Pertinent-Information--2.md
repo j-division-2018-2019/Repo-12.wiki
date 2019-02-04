@@ -17,7 +17,7 @@ All the boxes are stored into a tube, one by one the boxes will fall onto a rota
 
 [Video of this model](https://www.youtube.com/watch?v=g3i51hdfLaw)
 
-### Sorting machine based on pick and place
+### 3. Sorting machine based on pick and place
 In this model the box is picked from the conveyor belt and taken in front of the sensor. After sensing, the box will be placed into their respective containers.
 
 #### Components required for this solution
@@ -37,7 +37,7 @@ The box will be placed on the conveyor belt. It will take the box to the pick up
 
 [Video for this model](https://www.youtube.com/watch?v=erUG6csqrmg)
 
-### Sorting machine based on rotating container
+### 3. Sorting machine based on rotating container
 In this model the boxes are placed on the conveyor, the boxes will move towards the container and will fall into the container.
 
 #### Components required for this solution
