@@ -42,6 +42,7 @@ In this model the boxes are placed on the conveyor, the boxes will move towards 
 
 #### Components required for this solution
 |Sr. No| Components|
+|-|-|
 |1.| Arduino Board|
 |2.| IR sensors|
 |3.| DC Motors|
