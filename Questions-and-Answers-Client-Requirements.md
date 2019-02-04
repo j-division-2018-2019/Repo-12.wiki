@@ -15,14 +15,14 @@
 ## Requirement Analysis
 |A.No|Answer|O|C|F|
 |-|-|-|-|-|
-|1|The product should cost approx. Rs 4000||*||
+|1|The product should cost approx. Rs 4000.||*||
 |2|It should be able sense and sort boxes based on shapes and colour.|*|||
-|3|It should sort 2 shapes and 2 colours||*||
-|4|Yes,the machine must be automated|*||| 
-|5|The size should be 2ftx2ftx3ft||*||
-|6|Yes, it should make a buzzing sound after every box|||*|
-|7|The boxes should be placed in respective colour containers|||*|
+|3|It should sort 2 shapes and 2 colours.||*||
+|4|Yes,the machine must be automated.|*||| 
+|5|The size should be 2ft x 2ft x 3ft.||*||
+|6|Yes, it should make a buzzing sound after every box.|||*|
+|7|The boxes should be placed in respective colour containers.|||*|
 |8|No, a display is not required but a buzzer would be good.|||*|
-|9|It must be stable enough to place the box without damage|*|||
-|10|You can use any design, but it should be safe|*|||
+|9|It must be stable enough to place the box without damage.|*|||
+|10|You can use any design, but it should be safe.|*|||
 
