@@ -37,7 +37,7 @@ The box will be placed on the conveyor belt. It will take the box to the pick up
 
 [Video for this model](https://www.youtube.com/watch?v=erUG6csqrmg)
 
-### 3. Sorting machine based on rotating container
+### 4. Sorting machine based on rotating container
 In this model the boxes are placed on the conveyor, the boxes will move towards the container and will fall into the container.
 
 #### Components required for this solution
