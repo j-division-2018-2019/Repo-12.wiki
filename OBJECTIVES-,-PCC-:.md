@@ -6,7 +6,6 @@ Sl.no|Objectives
 2.|Safety
 3.|Automation
 4.|User Friendly
-## Objective Tree
 
 ## Pair-wise Comparsion Chart(PCC)
                                       List of Pair-wise Comparsion Chart
@@ -17,7 +16,7 @@ Goals|Stability|Safety|Automation|User Friendly|Score
 **Automation**|1|1|***|2|4
 **User Friendly**|1|2|1|***|4
 
-Prioritized Objective List
+## Prioritized Objective List
                                                  List of objectives
 Sl.no|Objective
 ----|------
