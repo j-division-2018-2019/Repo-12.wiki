@@ -24,4 +24,9 @@ Sl.no|Objective
 2|Safety
 3|Automation
 4|User Friendly       
+
+1	The product should cost approx. Rs 4000		*	
+2	It should be able sense and sort boxes based on shapes and colour.	*		
+3	It should sort 2 shapes and 2 colours		*			
+5	The size should be 2ftx2ftx3ft
     
