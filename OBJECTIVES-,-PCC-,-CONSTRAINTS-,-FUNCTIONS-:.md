@@ -29,8 +29,8 @@ Sl.no|Objective
                                                  List of constraints
 Sl.no|Constraints
 ----|------
-1|The product should cost approximately Rs 4000.		
-2|It should sort 2 shapes and 2 colours	.		
+1|The product cost should not exceed Rs 4000.		
+2|It should sort atleast 2 shapes and 2 colours	.		
 3|The size should be 2ft x 2ft x 3ft.
 
 ## List of Functions
