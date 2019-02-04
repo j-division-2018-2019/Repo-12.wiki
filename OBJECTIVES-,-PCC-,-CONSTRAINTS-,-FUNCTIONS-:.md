@@ -29,15 +29,15 @@ Sl.no|Objective
                                                  List of constraints
 Sl.no|Constraints
 ----|------
-1|The product should cost approximately Rs 4000			
-2|It should sort 2 shapes and 2 colours			
-3|The size should be 2ft x 2ft x 3ft
+1|The product should cost approximately Rs 4000.		
+2|It should sort 2 shapes and 2 colours	.		
+3|The size should be 2ft x 2ft x 3ft.
 
 ## List of Functions
                                                  List of functions
 Sl.no|Functions
 ----|------
-1|Yes, it should make a buzzing sound after every box			
-2|The boxes should be placed in respective colour containers			
-3|No, a display is not required but a buzzer would be good.
+1|It sorts boxes according to Shape and Colours.		
+2|The boxes should be placed in respective colour containers.			
+3|It gives a buzzer after every 10 boxes sorted.
     
