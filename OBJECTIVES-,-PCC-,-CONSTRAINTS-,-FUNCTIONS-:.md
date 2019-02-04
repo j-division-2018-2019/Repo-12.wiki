@@ -20,8 +20,8 @@ Goals|Stability|Safety|Automation|User Friendly|Score
                                                  List of objectives
 Sl.no|Objective
 ----|--------
-1|Stability
-2|Safety
+1|Safety
+2|Stability
 3|Automation
 4|User Friendly       
 
