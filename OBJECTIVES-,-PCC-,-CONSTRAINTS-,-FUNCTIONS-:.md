@@ -38,6 +38,7 @@ Sl.no|Constraints
 Sl.no|Functions
 ----|------
 1|It sorts boxes according to Shape and Colour.		
-2|The boxes should be placed in respective colour containers.			
+2|The boxes will be placed in respective colour containers.			
 3|It gives a buzzer after every 10 boxes sorted.
+
     
