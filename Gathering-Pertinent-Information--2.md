@@ -58,23 +58,23 @@ Box is placed on the conveyor belt which moves with the help of DC motors. Belt 
 ## References
 
 [1].
-Video by: Truong-Dong Do
-Published on: 26 September 2018
+Video by: Truong-Dong Do , 
+Published on: 26 September 2018 ,
 Link: https://www.youtube.com/watch?v=_sfK8l1_19s
 
 [2].
-Video by: How to Mechatronics
-Published on: 13 July 2016
+Video by: How to Mechatronics , 
+Published on: 13 July 2016 , 
 Link: https://www.youtube.com/watch?v=g3i51hdfLaw
 
 [3].
-Video by: Robo Ventures
-Published on: 16 June 2018
+Video by: Robo Ventures , 
+Published on: 16 June 2018 , 
 link: https://www.youtube.com/watch?v=erUG6csqrmg
 
 [4].
-Video by: Nandika Siriniwan
-Published on: 17 March 2017
+Video by: Nandika Siriniwan , 
+Published on: 17 March 2017 , 
 Link: https://www.youtube.com/watch?v=F_4-iwNcRfU
 
 
