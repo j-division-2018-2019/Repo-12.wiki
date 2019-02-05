@@ -32,6 +32,8 @@ Sl.no|Constraints
 1|The product cost should not exceed Rs 4000.		
 2|It should sort atleast 2 shapes and 2 colours	.		
 3|The size should be 2ft x 2ft x 3ft.
+4|Sensor can only sense red green and blue colour.
+
 
 ## List of Functions
                                                  List of functions
