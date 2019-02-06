@@ -29,9 +29,9 @@ Sl.no|Objective
 ----|--------
 1|Safety
 2|Stability
-3|Automatic
-4|Interactive
-5|Selective
+3|Accuracy
+4|Automatic
+5|Interactive
 6|User-friendly      
 
 ## List of Constraints
