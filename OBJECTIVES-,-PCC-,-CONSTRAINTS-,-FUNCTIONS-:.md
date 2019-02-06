@@ -14,13 +14,13 @@ Sl.no|Objectives
                                       List of Pair-wise Comparsion Chart
 Goals|Stability|Safety|Automatic|User Friendly|Interactivity|Selectivity|Accuracy|Score
 ------|------|------|------|------|------|------|------|------|
-**Stability**|***|0|1|1|1|1|4|
-**Safety**|1|***|1|1|1|1|5|
-**Automatic**|0|0|***|1|1|1|3|
-**User Friendly**|0|0|0|***|0|0|0|
-**Interactive**|0|0|0|1|***|1|2|
-**Selective**|0|0|0|1|0|***|1|
-**Accuracy**|0|0|1|1|1||***|1|
+**Stability**|***|0|1|1|1|1|1|5|
+**Safety**|1|***|1|1|1|1|1|6|
+**Automatic**|0|0|***|1|1|1||3|
+**User Friendly**|0|0|0|***|0|0||0|
+**Interactive**|0|0|0|0|***|1|1|2|
+**Selective**|0|0|0|1|0|***|0|1|
+**Accuracy**|0|0|1|1|1||***|1|4|
 
 
 ## Prioritized Objective List
