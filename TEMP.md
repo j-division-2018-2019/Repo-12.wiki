@@ -16,6 +16,10 @@ Now when current is passed through the armature it behaves like an electromagnet
 
 Such an armature can make only half a rotation cause the sides of the armature gets reversed and so as the magnetic forces acting on them. To continue the rotation we need to reverse the direction of current after each half rotation so a split ring is used to flip currrent
 
+applications:DC motors are suitable for many applications – including conveyors, turntables and others for which adjustable speed and constant or low-speed torque are required. They also work well in dynamic braking and reversing applications, which are common in many industrial machines.
+
+Their quick acceleration, stopping and reversing – along with their linear-speed torque curve – make the DC motor a popular choice in many new designs, particularly for fractional hp applications.
+
 SERVOMOTOR
  servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.
 
