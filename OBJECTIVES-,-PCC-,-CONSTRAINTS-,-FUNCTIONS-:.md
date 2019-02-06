@@ -6,15 +6,19 @@ Sl.no|Objectives
 2.|Safety
 3.|Automatic
 4.|User Friendly
+5.|Interactive
+6.|Selective
 
 ## Pair-wise Comparsion Chart(PCC)
                                       List of Pair-wise Comparsion Chart
-Goals|Stability|Safety|Automatic|User Friendly|Score
-------|------|------|------|------|------
-**Stability**|***|0|1|1|2
-**Safety**|1|***|1|1|3
-**Automatic**|0|0|***|1|1
-**User Friendly**|0|0|0|***|0
+Goals|Stability|Safety|Automatic|User Friendly|Interactive|Selective|Score
+------|------|------|------|------|------|------|------|
+**Stability**|***|0|1|1|1|1|4|
+**Safety**|1|***|1|1|1|1|5|
+**Automatic**|0|0|***|1|1|1|3|
+**User Friendly**|0|0|0|***|0|0|0|
+**Interactive**|0|0|0|1|***|1|2|
+**Selective**|0|0|0|1|0|***|1|
 
 ## Prioritized Objective List
                                                  List of objectives
@@ -23,7 +27,9 @@ Sl.no|Objective
 1|Safety
 2|Stability
 3|Automatic
-4|User Friendly       
+4|Interactive
+5|Selective
+6|User-friendly      
 
 ## List of Constraints
                                                  List of constraints
@@ -32,7 +38,8 @@ Sl.no|Constraints
 1|The product cost should not exceed Rs 4000.		
 2|It should sort atleast 2 shapes and 2 colours	.		
 3|The size should be 2ft x 2ft x 3ft.
-4|It can only sense red green and blue colour.
+4|The machine must work atleast for three hours.
+5|
 
 
 ## List of Functions
