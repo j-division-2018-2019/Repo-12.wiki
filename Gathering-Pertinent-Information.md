@@ -93,6 +93,8 @@ In this model the boxes are placed on the conveyor, the boxes will move towards 
 #### Working principle
 Box is placed on the conveyor belt which moves with the help of DC motors. Belt will take the box into the sensing area. After sensing, box moves further. Containers are rotating with the help of a servo motor. Container gets align with the conveyor belt and the box falls into the respective container. All the programming is done and stored in arduino board.[4]
 
+![](http://engexptemp.jigsy.com/files/images/251ea8bb-dce7-4a47-83f8-22f4e01771b2.png)
+
 [Video for this model](https://www.youtube.com/watch?v=F_4-iwNcRfU)
 
 ## References
