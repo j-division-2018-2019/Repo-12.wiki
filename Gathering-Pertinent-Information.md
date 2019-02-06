@@ -99,8 +99,27 @@ Box is placed on the conveyor belt which moves with the help of DC motors. Belt 
 
 ## Major Components we use for sorting machine
 
-## 1. Arduino Board
+### 1. Arduino Board
 ![](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
+
+#### Working principle
+Aurdino is micro-controller which can easily be programmed, reprogrammed and erased at any instant of time. Arduino uses a hardware known as the Arduino development board and  software  for  developing the code  known  as  the Arduino IDE  (Integrated Development  Environment).  Built  up  with  the  8-bit  Atmel  AVR  microcontroller's  that  are manufactured by Atmel or a 32-bit Atmel ARM, these microcontrollers can be programmed easily using the C or C++ language in the Arduino IDE. Aurdino board consists of micro-controller, USB connector, Power port, USB interface Chip, Digital I/O pins, Analog input pins, power pins, Voltage regulator, Master reset button, ICSP Header pins, RX/TX LED.[5]
+
+#### Applications of Aurdino Board
+1. 3D printer.
+2. To control and handle more than one motor.
+3. Robot with many sensors.
+4. CNC router.
+5. Temperature detection and sensation
+6. Detection of water level
+7. Automation and security projects
+8. Internet of things applications
+9. Multitasking or parallel programming
+10.8 bit computers.
+
+### 2. IR Sensor (RGB sensor)
+
+
 
 ## References
 
@@ -123,6 +142,15 @@ link: https://www.youtube.com/watch?v=erUG6csqrmg
 Video by: Nandika Siriniwan , 
 Published on: 17 March 2017 , 
 Link: https://www.youtube.com/watch?v=F_4-iwNcRfU
+
+[5].
+Written by: Leo Louis
+Working in: 1Department of Electronics and Communication Engineering, Gujarat Technological
+University, Ahmedabad, India.
+Published on: April 2016.
+Link: https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
+
+
 
 
 
