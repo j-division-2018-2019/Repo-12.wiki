@@ -15,3 +15,12 @@ The second magnetic field is produced by the rotor / armature / many other names
 Now when current is passed through the armature it behaves like an electromagnet and a force is exerted on the armature due to the magnetic field by the stator. Now the situation is quite similar like two magnets brought close together to each other - they will either repel each other or attract. The armature is constructed in such a way that one of its side is attracted and the other is repelled and this causes it to rotate.
 
 Such an armature can make only half a rotation cause the sides of the armature gets reversed and so as the magnetic forces acting on them. To continue the rotation we need to reverse the direction of current after each half rotation so a split ring is used to flip currrent
+
+SERVOMOTOR
+ servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.
+
+It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+
+Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
+
+Servomotors are used in applications such as robotics, cnc machinery or automated manufacturing.
