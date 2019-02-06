@@ -145,7 +145,7 @@ A dc motor has two magnetic fields, one produced by the field or stator. It can 
 5. Elevators.
 6. Air compressor.
 
-4. Servo Motor
+## 4.Servo Motor
 ![](https://tse2.mm.bing.net/th?id=OIP.orQg-hMQc_l5qgqKkZezOwHaGH&pid=15.1&P=0&w=184&h=153)
 
 #### Working Principle
