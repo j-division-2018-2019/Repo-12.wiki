@@ -97,6 +97,11 @@ Box is placed on the conveyor belt which moves with the help of DC motors. Belt 
 
 [Video for this model](https://www.youtube.com/watch?v=F_4-iwNcRfU)
 
+## Major Components we use for sorting machine
+
+## 1. Arduino Board
+![](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
+
 ## References
 
 [1].
@@ -118,7 +123,6 @@ link: https://www.youtube.com/watch?v=erUG6csqrmg
 Video by: Nandika Siriniwan , 
 Published on: 17 March 2017 , 
 Link: https://www.youtube.com/watch?v=F_4-iwNcRfU
-
 
 
 
