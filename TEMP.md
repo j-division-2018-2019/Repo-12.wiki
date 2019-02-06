@@ -16,9 +16,10 @@ Now when current is passed through the armature it behaves like an electromagnet
 
 Such an armature can make only half a rotation cause the sides of the armature gets reversed and so as the magnetic forces acting on them. To continue the rotation we need to reverse the direction of current after each half rotation so a split ring is used to flip currrent
 
-applications:DC motors are suitable for many applications – including conveyors, turntables and others for which adjustable speed and constant or low-speed torque are required. They also work well in dynamic braking and reversing applications, which are common in many industrial machines.
+applications:DC motors are suitable for many applications
+1) They are used in conveyors and turntables. because they need low speed torque and adjustable speed.
+2)they are used in reversing in many industrial machines
 
-Their quick acceleration, stopping and reversing – along with their linear-speed torque curve – make the DC motor a popular choice in many new designs, particularly for fractional hp applications.
 
 SERVOMOTOR
 https://www.quora.com/What-is-servo-motor
