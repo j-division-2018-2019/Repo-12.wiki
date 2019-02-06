@@ -130,7 +130,7 @@ The light sensor works by shining a white light at an object and then recording 
 4. To seperate Cargo boxes.
 5. Used in Paint industries to sort colour boxes.
 
-## DC Motors
+## 3.DC Motors
 ![](https://tse3.mm.bing.net/th?id=OIP.yhCnbrt_VFAMzJLThZ33NgHaHa&pid=15.1&P=0&w=300&h=300)
 
 #### Working Principle
@@ -139,6 +139,19 @@ The light sensor works by shining a white light at an object and then recording 
 A dc motor has two magnetic fields, one produced by the field or stator. It can be a permanent magnet or an electromagnet. Usually smaller dc motors use permanent magnets.The second magnetic field is produced by the rotor / armature / many other names. This is the rotating part. It is always of electromagnet type and consists of insulated wire around a soft iron core.[7]
 
 #### Application of DC Motor
+1. conveyors and turntables. 
+3. Electric traction.
+4. Cranes.
+5. Elevators.
+6. Air compressor.
+
+4. Servo Motor
+![](https://tse2.mm.bing.net/th?id=OIP.orQg-hMQc_l5qgqKkZezOwHaGH&pid=15.1&P=0&w=184&h=153)
+
+#### Working Principle
+
+
+
 
 
 
