@@ -19,6 +19,13 @@ Such an armature can make only half a rotation cause the sides of the armature g
 applications:DC motors are suitable for many applications
 1) They are used in conveyors and turntables. because they need low speed torque and adjustable speed.
 2)they are used in reversing in many industrial machines
+3)Electric traction
+4)Cranes
+5)Elevators
+6)Air compressor
+7)Vacuum cleaner
+8)Hair drier
+9)Sewing machine
 
 
 SERVOMOTOR
