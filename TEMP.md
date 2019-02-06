@@ -37,3 +37,11 @@ It consists of a suitable motor coupled to a sensor for position feedback. It al
 Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
 
 Servomotors are used in applications such as robotics, cnc machinery or automated manufacturing.
+In Industries they are used in machine tools, packaging, factory automation, material handling, printing converting, assembly lines, and many other demanding applications robotics, CNC machinery or automated manufacturing.
+uses
+1.They are also used in radio controlled airplanes to control the positioning and movement of elevators.
+2.They are used in robots because of their smooth switching on and off and accurate positioning.
+3.They are also used by aerospace industry to maintain hydraulic fluid in their hydraulic systems.
+4.They are used in many radio controlled toys.
+5.They are used in electronic devices such as DVDs or Blue ray Disc players to extend or replay the disc trays.
+6.They are also being used in automobiles to maintain the speed of vehicles.
