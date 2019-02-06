@@ -120,6 +120,11 @@ Aurdino is micro-controller which can easily be programmed, reprogrammed and era
 ### 2. IR Sensor (RGB sensor)
 
 
+The light sensor works by shining a white light at an object and then recording the reflected colour. It can also record the intensity of the reflection (brightness). Through red, green and blue colour filters the photodiode converts the amount of light to current. The converter then converts the current to voltage which our arduino can read.[6]
+
+
+
+
 
 ## References
 
@@ -149,6 +154,11 @@ Working in: 1Department of Electronics and Communication Engineering, Gujarat Te
 University, Ahmedabad, India.
 Published on: April 2016.
 Link: https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
+
+[6].
+Published by: Instructables
+Published on: 25 June 2018
+Link: 
 
 
 
