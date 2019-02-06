@@ -8,6 +8,7 @@ Sl.no|Objectives
 4.|User Friendly
 5.|Interactive
 6.|Selective
+7.|Accuracy
 
 ## Pair-wise Comparsion Chart(PCC)
                                       List of Pair-wise Comparsion Chart
@@ -19,6 +20,8 @@ Goals|Stability|Safety|Automatic|User Friendly|Interactive|Selective|Score
 **User Friendly**|0|0|0|***|0|0|0|
 **Interactive**|0|0|0|1|***|1|2|
 **Selective**|0|0|0|1|0|***|1|
+**Accuracy**|0|0|0|1|0|***|1|
+
 
 ## Prioritized Objective List
                                                  List of objectives
