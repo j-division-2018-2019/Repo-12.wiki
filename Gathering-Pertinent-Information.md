@@ -133,6 +133,15 @@ The light sensor works by shining a white light at an object and then recording 
 ## DC Motors
 ![](https://tse3.mm.bing.net/th?id=OIP.yhCnbrt_VFAMzJLThZ33NgHaHa&pid=15.1&P=0&w=300&h=300)
 
+#### Working Principle
+1. Like poles of a magnet repel and unlike ones attract. All of us has played with magnets and we do know this simple observation.
+2. Magnetic effect of current.
+A dc motor has two magnetic fields, one produced by the field or stator. It can be a permanent magnet or an electromagnet. Usually smaller dc motors use permanent magnets.The second magnetic field is produced by the rotor / armature / many other names. This is the rotating part. It is always of electromagnet type and consists of insulated wire around a soft iron core.[7]
+
+#### Application of DC Motor
+
+
+
 
 
 
@@ -171,6 +180,9 @@ Link: https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
 Published by: Instructables
 Published on: 25 June 2018
 Link: https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
+
+[7].
+
 
 
 
