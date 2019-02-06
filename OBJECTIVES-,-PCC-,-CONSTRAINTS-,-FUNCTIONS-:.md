@@ -43,7 +43,7 @@ Sl.no|Constraints
 3|The size should be 2ft x 2ft x 3ft.
 4|The machine must work atleast for three hours.
 5|Weight of the boxes should be less than 50 grams.
-6|Number of boxes needed to be sorted in a minute should not exceed 15
+6|Number of boxes needed to be sorted in a minute should be atleast 15.
 
 
 ## List of Functions
