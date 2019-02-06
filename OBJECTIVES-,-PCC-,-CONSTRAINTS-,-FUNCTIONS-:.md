@@ -20,7 +20,7 @@ Goals|Stability|Safety|Automatic|User Friendly|Interactive|Selective|Accuracy|Sc
 **User Friendly**|0|0|0|***|0|0|0|
 **Interactive**|0|0|0|1|***|1|2|
 **Selective**|0|0|0|1|0|***|1|
-**Accuracy**|0|0|0|1|0|***|1|
+**Accuracy**|0|0|1|1|1||***|1|
 
 
 ## Prioritized Objective List
