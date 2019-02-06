@@ -6,13 +6,13 @@ Sl.no|Objectives
 2.|Safety
 3.|Automatic
 4.|User Friendly
-5.|Interactive
-6.|Selective
+5.|Interactivity
+6.|Selectivity
 7.|Accuracy
 
 ## Pair-wise Comparsion Chart(PCC)
                                       List of Pair-wise Comparsion Chart
-Goals|Stability|Safety|Automatic|User Friendly|Interactive|Selective|Accuracy|Score
+Goals|Stability|Safety|Automatic|User Friendly|Interactivity|Selectivity|Accuracy|Score
 ------|------|------|------|------|------|------|------|------|
 **Stability**|***|0|1|1|1|1|4|
 **Safety**|1|***|1|1|1|1|5|
