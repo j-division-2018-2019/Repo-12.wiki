@@ -118,16 +118,20 @@ Aurdino is micro-controller which can easily be programmed, reprogrammed and era
 10.8 bit computers.
 
 ### 2. IR Sensor (RGB sensor)
+![](https://tse2.mm.bing.net/th?id=OIP.XptuFl5r4eMHTyGQcYVF9AHaHa&pid=15.1&P=0&w=300&h=300)
 
-
+#### Working Principle
 The light sensor works by shining a white light at an object and then recording the reflected colour. It can also record the intensity of the reflection (brightness). Through red, green and blue colour filters the photodiode converts the amount of light to current. The converter then converts the current to voltage which our arduino can read.[6]
 
 #### Applications of IR sensor (RGB Sensor)
 1. Brick sorter.
 2. To separate vegetables according to their color.
 3. Avoids separation of medicines in pharmautical industries.
-4.To seperate Cargo boxes.
-5.Used in Paint industries to sort colour boxes.
+4. To seperate Cargo boxes.
+5. Used in Paint industries to sort colour boxes.
+
+## DC Motors
+![](https://tse3.mm.bing.net/th?id=OIP.yhCnbrt_VFAMzJLThZ33NgHaHa&pid=15.1&P=0&w=300&h=300)
 
 
 
