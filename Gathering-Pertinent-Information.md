@@ -149,6 +149,10 @@ A dc motor has two magnetic fields, one produced by the field or stator. It can 
 ![](https://tse2.mm.bing.net/th?id=OIP.orQg-hMQc_l5qgqKkZezOwHaGH&pid=15.1&P=0&w=184&h=153)
 
 #### Working Principle
+servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
+
+#### Applications of Servo Motor
+
 
 
 
