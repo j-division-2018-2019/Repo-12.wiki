@@ -2,7 +2,7 @@ The light sensor works by shining a white light at an object and then recording 
 https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
 
 DC MOTOR
-
+https://www.quora.com/How-does-a-DC-motor-work
 1. Like poles of a magnet repel and unlike ones attract. All of us has played with magnets and we do know this simple observation.
 
 2. Magnetic effect of current.
