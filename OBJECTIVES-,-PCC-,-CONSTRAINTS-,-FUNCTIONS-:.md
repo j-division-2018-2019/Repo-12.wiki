@@ -54,5 +54,7 @@ Sl.no|Functions
 2|The boxes will be placed in respective colour containers.			
 3|It gives a notification after every 10 boxes sorted.
 4|It rejects the box if it has any irregular shape.
+5|
+6|
 
     
