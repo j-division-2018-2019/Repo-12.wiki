@@ -32,7 +32,7 @@ Sl.no|Constraints
 1|The product cost should not exceed Rs 4000.		
 2|It should sort atleast 2 shapes and 2 colours	.		
 3|The size should be 2ft x 2ft x 3ft.
-4|Sensor can only sense red green and blue colour.
+4|It can only sense red green and blue colour.
 
 
 ## List of Functions
@@ -42,5 +42,6 @@ Sl.no|Functions
 1|It sorts boxes according to Shape and Colour.		
 2|The boxes will be placed in respective colour containers.			
 3|It gives a notification after every 10 boxes sorted.
+4|
 
     
