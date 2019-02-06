@@ -21,6 +21,7 @@ applications:DC motors are suitable for many applications – including conveyor
 Their quick acceleration, stopping and reversing – along with their linear-speed torque curve – make the DC motor a popular choice in many new designs, particularly for fractional hp applications.
 
 SERVOMOTOR
+https://www.quora.com/What-is-servo-motor
  servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.
 
 It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
