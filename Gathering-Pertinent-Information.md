@@ -158,7 +158,7 @@ Link: https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
 [6].
 Published by: Instructables
 Published on: 25 June 2018
-Link: 
+Link: https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
 
 
 
