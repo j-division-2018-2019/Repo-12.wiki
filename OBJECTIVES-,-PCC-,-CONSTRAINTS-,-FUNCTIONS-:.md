@@ -42,7 +42,8 @@ Sl.no|Constraints
 2|It should sort atleast 2 shapes and 2 colours	.		
 3|The size should be 2ft x 2ft x 3ft.
 4|The machine must work atleast for three hours.
-5|
+5|Weight of the boxes should be less than 50 grams.
+6|Number of boxes needed to be sorted in a minute shoukd not exceed 15
 
 
 ## List of Functions
