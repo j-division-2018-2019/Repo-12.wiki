@@ -147,6 +147,7 @@ A dc motor has two magnetic fields, one produced by the field or stator. It can 
 
 
 
+
 ## References
 
 [1].
@@ -182,6 +183,9 @@ Published on: 25 June 2018
 Link: https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
 
 [7].
+Published by: Avinash kumar 
+Published on: 24 May 2014
+Link: https://www.quora.com/How-does-a-DC-motor-work
 
 
 
