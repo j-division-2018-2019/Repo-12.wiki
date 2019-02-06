@@ -152,6 +152,11 @@ A dc motor has two magnetic fields, one produced by the field or stator. It can 
 servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
 
 #### Applications of Servo Motor
+1. They are also used in radio controlled airplanes to control the positioning and movement of elevators. 
+2. They are used in robots because of their smooth switching on and off and accurate positioning. 
+3. They are also used by aerospace industry to maintain hydraulic fluid in their hydraulic systems. 
+4. They are used in many radio controlled toys. 
+5. They are used in electronic devices such as DVDs or Blue ray Disc players to extend or replay the disc trays.
 
 
 
