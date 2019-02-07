@@ -163,19 +163,6 @@ servomotor is a rotary actuator or linear actuator that allows for precise contr
 
 A jumper wire is an electrical wire ,or group of them in a cable, with a connector or pin at each end, which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components , without soldering. Individual jumper wires are fitted by inserting their "end connectors" into the slots provided in a breadboard, the header connector of a circuit board, or a piece of test equipment.[9]
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## References
 
  [1].
@@ -216,6 +203,16 @@ A jumper wire is an electrical wire ,or group of them in a cable, with a connect
  Link: https://www.quora.com/How-does-a-DC-motor-work
 
  [8].
+ Published by: Tarun Agrawal
+ Published on: 28 June 2016
+ Link: https://www.quora.com/What-is-servo-motor
+
+ [9].
+ Published by: Neeraj Kumar
+ Published on: 19 November 2016
+ Link: https://www.quora.com/What-is-jumper
+
+ 
  
  
 
