@@ -32,7 +32,8 @@ Sl.no|Objective
 3|Accuracy
 4|Automatic
 5|Interactive
-6|User-friendly      
+6|Selective
+7|User-friendly      
 
 ## List of Constraints
                                                  List of constraints
