@@ -51,11 +51,11 @@ Sl.no|Constraints
                                                  List of functions
 Sl.no|Functions
 ----|------
-1|It sorts boxes according to Shape and Colour.		
-2|The boxes will be placed in respective colour containers.			
+1|It senses the colour and shape of the box.
+2|It sorts boxes according to Shape and Colour.				
 3|It gives a notification after every 10 boxes sorted.
 4|It rejects the box if it has any irregular shape.
-5|
+5|The boxes will be placed in respective colour containers.	
 6|
 
     
