@@ -56,6 +56,6 @@ Sl.no|Functions
 3|It gives a notification after every 10 boxes sorted.
 4|It rejects the box if it has any irregular shape.
 5|The boxes will be placed in respective colour containers.	
-6|
+6|It gives a notification if any irregular shape or colour if encountered. 
 
     
