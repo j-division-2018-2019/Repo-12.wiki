@@ -44,20 +44,18 @@ Sl.no|Objectives
 3.|Automatic
 4.|User Friendly
 5.|Interactive
-6.|Selective
-7.|Accuracy
+6.|Accuracy
 
 ## Pair-wise Comparsion Chart(PCC)
                                       List of Pair-wise Comparsion Chart
-Goals|Stability|Safety|Automatic|User Friendly|Interactive|Selective|Accuracy|Score
-------|------|------|------|------|------|------|------|------|
-**Stability**|***|0|1|1|1|1|1|5|
-**Safety**|1|***|1|1|1|1|1|6|
-**Automatic**|0|0|***|1|1|1|0|3|
-**User Friendly**|0|0|0|***|0|0|0|0|
-**Interactive**|0|0|0|1|***|1|0|2|
-**Selective**|0|0|0|1|0|***|0|1|
-**Accuracy**|0|0|1|1|1|1|***|4|
+Goals|Stability|Safety|Automatic|User Friendly|Interactive|Accuracy|Score
+------|------|------|------|------|------|-----|------|
+**Stability**|***|0|1|1|1|1|5|
+**Safety**|1|***|1|1|1|1|6|
+**Automatic**|0|0|***|1|1|0|3|
+**User Friendly**|0|0|0|***|0|0|0|
+**Interactive**|0|0|0|1|***|0|2|
+**Accuracy**|0|0|1|1|1|***|4|
 
 
 ## Prioritized Objective List
@@ -69,8 +67,7 @@ Sl.no|Objective
 3|Accuracy
 4|Automatic
 5|Interactive
-6|Selective
-7|User-friendly      
+6|User-friendly      
 
 ## List of Constraints
                                                  List of constraints
