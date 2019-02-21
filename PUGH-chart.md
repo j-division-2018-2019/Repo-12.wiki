@@ -18,6 +18,19 @@ Automatic|5
 Interactive|4
 User-friendly|2 
 
+# PUGH Chart
+**Objectives**|**Weightage**|**Design 1**|**Design 2**|**Design 3**|**Design    4**
+-|-|-|-|-|-
+**Safety**|9|**-**|**--**|Datum|**+**|
+**Stability**|8|**-**|**-**|Datum|**+**|
+**Accuracy**|7|**-**|**-**|Datum|**+**|
+**Automatic**|5|**-**|**-**|Datum|**++**|
+**Interactive**|4|**-**|**-**|Datum|**+**|
+**User-friendly**|2|**+**|**-**|Datum|**--**|
+**+Score**||2|0|0|38|
+**-Score**||33|44|0|4|
+**TOTAL**||-31|-44|0|34|
+
 # Justification
 Design No 1.| Objective | Score | Justifiction 
 -|-|-|-
