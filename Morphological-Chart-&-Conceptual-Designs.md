@@ -6,3 +6,14 @@
 |4.| Sorting | ![](https://cdn4.vectorstock.com/i/1000x1000/26/13/special-isometric-robotic-arm-vector-20452613.jpg) | ![](https://www.playgear.co.nz/images/170/large/SL-5DW-STR-fushia.jpg)  | ![](https://ae01.alicdn.com/kf/HTB19ByjKFXXXXboXpXXq6xXFXXXM/Antislip-T-Shape-Wrench-8mm-Hex-Socket-Wrench-Tool-Wrench.jpg_640x640.jpg) |![](https://images-na.ssl-images-amazon.com/images/I/71jOzFJjOfL._SY450_.jpg) |
 |5.| Placing | ![](https://www.papermart.com/Images/Item/jpg_industrial_box/rsc_standard.jpg?rnd=3) |![](https://www.plastor.co.uk/images/detailed/16/Quarter_Partition_Insert_Boxes_for_Euo_Containers_B.jpg) | ![](https://www.brplastics.com/images/bowl-7qt-2-Edit.jpg)||
 |6.| Notification | ![](https://potentiallabs.com/cart/image/cache/catalog/Arduino/10%20mm%20red%20led-800x800.jpg) | ![](https://i.ebayimg.com/images/g/CnAAAOSwuMFUgXDM/s-l640.jpg)| ![](https://sc01.alicdn.com/kf/HTB1o1HtKpXXXXXFXXXXq6xXFXXXi/Small-128x64-LCD-Display.jpg) |  |
+
+# Conceptual Designs
+## Design 1. Slide Mechanism
+
+## Design 2. Vaccum Pick-Place Mechanism
+
+## Design 3. Rotating Container Mechanism
+
+## Design 4. Hydraulic Mechanism 
+
+
