@@ -9,3 +9,12 @@
 **+Score**||2|0|0|38|
 **-Score**||33|44|0|4|
 **TOTAL**||-31|-44|0|34|
+
+## **Idendified Sub Systems List:**
+**Sl.No**|**Sub System name**
+-|-
+1|Movement
+2|Sorting 
+3|Placement
+4|Notification
+
