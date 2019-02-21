@@ -23,42 +23,42 @@
 
 -|**Sub System 2**|**Sub System 3**|**Sub System 4**
 -|-|-|-
-Energy Interaction|||
-Data Interaction|||
-Material Interaction|||
-Spatial Interaction|||
+Energy Interaction|-|-|-
+Data Interaction|+|+|-
+Material Interaction|+|+|+
+Spatial Interaction|-|-|-
 
-**Explanation of sub system 1:**
+**Explanation of sub system 1:**All the sub systems have their seperate source of energy. Data flows from sub system 1 to 2 & 1 to 3. Box moves from all the sub systems. All the sub systems are not connected to sub system 1.
 
 **Sub System 2:**
 
 -|**Sub System 1**|**Sub System 3**|**Sub System 4**
 -|-|-|-
-Energy Interaction|||
-Data Interaction|||
-Material Interaction|||
-Spatial Interaction|||
+Energy Interaction|-|-|-
+Data Interaction|+|+|+
+Material Interaction|-|+|-
+Spatial Interaction|-|-|+
 
-**Explanation of sub system 2:**
+**Explanation of sub system 2:**Data flows from sub system 2 to all the other sub systems. Box flows from 2 to 3 sub system. There is connection between 2 and 4 sub systems
 
 **Sub System 3:**
 
 -|**Sub System 1**|**Sub System 2**|**Sub System 4**
 -|-|-|-
-Energy Interaction|||
-Data Interaction|||
-Material Interaction|||
-Spatial Interaction|||
+Energy Interaction|-|-|-
+Data Interaction|+|+|-
+Material Interaction|-|-|-
+Spatial Interaction|-|-|-
 
-**Explanation of sub system 3:**
+**Explanation of sub system 3:** Only Data flows from Sub system 3 to 1 & 2 sub systems. 
 
 **Sub System 4:**
 
 -|**Sub System 1**|**Sub System 2**|**Sub System 3**
 -|-|-|-
-Energy Interaction|||
-Data Interaction|||
-Material Interaction|||
-Spatial Interaction|||
+Energy Interaction|-|-|-
+Data Interaction|-|+|-
+Material Interaction|-|-|-
+Spatial Interaction|-|-|-
 
-**Explanation of sub system 4:**
+**Explanation of sub system 4:**Only data flows from Sub system 4 to 2.
