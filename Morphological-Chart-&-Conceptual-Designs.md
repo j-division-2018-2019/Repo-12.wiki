@@ -16,5 +16,6 @@
 
 
 ## Design 4. Hydraulic Mechanism 
+![](http://engexptemp.jigsy.com/files/images/a8ad387c-d83f-478f-acc0-5e47a09a6882.jpg)
 
 
