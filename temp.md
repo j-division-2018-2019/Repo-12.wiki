@@ -6,6 +6,6 @@
 **Automatic**|5|||Datum||
 **Interactive**|4|||Datum||
 **User-friendly**|2|||Datum||
-**+Score**||||||
-**-Score**||||||
-**TOTAL**||||||
+**+Score**||||0||
+**-Score**||||0||
+**TOTAL**||||0||
