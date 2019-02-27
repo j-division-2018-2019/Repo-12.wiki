@@ -9,14 +9,13 @@
 
 # Conceptual Designs
 ## Design 1. Rotating Container Mechanism
-![](http://engexptemp.jigsy.com/files/resized/84854/cropped/640;640;f0c038c99b6d40883f0de8a5b9a4f22af1f7a5db.jpg)
+![](http://engexptemp.jigsy.com/files/images/b39afd30-dac0-4a67-94b1-9a8889cce975.png)
 
 ## Design 2. Vaccum Pick-Place Mechanism
-![](http://engexptemp.jigsy.com/files/resized/84856/cropped/640;640;e2534b4975b0ebd44f49abdba8ec198668388690.jpg)
+![](http://engexptemp.jigsy.com/files/resized/84860/cropped/640;640;66d70f66c01eb66e7e708b9ef7cd490d79d74cae.png)
 
 ## Design 3.  Slide Mechanism
-![](http://engexptemp.jigsy.com/files/resized/84857/cropped/640;640;dba51d09410a54809d5fdb26292ecabf3a446cd1.jpg)
+![](http://engexptemp.jigsy.com/files/resized/84861/cropped/640;640;a71eba2033d7ec7f0f4dd07ea551f66390a77e6f.png)
 
 ## Design 4. Hydraulic Mechanism 
-![](http://engexptemp.jigsy.com/files/images/72930257-3515-4ad9-80eb-7aff918dccb7.jpg)
-
+![](http://engexptemp.jigsy.com/files/resized/84859/cropped/640;640;cc8f7c2f6c34e0eac12e394169844add88423211.png)
