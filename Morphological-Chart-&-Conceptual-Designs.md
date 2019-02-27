@@ -12,9 +12,10 @@
 ![](http://engexptemp.jigsy.com/files/images/b39afd30-dac0-4a67-94b1-9a8889cce975.png)
 
 ## Design 2. Vaccum Pick-Place Mechanism
-![](http://engexptemp.jigsy.com/files/resized/84860/cropped/640;640;66d70f66c01eb66e7e708b9ef7cd490d79d74cae.png)
+![](http://engexptemp.jigsy.com/files/resized/84932/cropped/640;640;d1972882b166fb5d1fafb7e605c76b0786e2c6c7.png)
 
 ## Design 3.  Slide Mechanism
 ![](http://engexptemp.jigsy.com/files/images/5f0cb7b7-894d-4ee0-898a-26ae86b6387e.jpeg)
+
 ## Design 4. Hydraulic Mechanism 
-![](http://engexptemp.jigsy.com/files/resized/84859/cropped/640;640;cc8f7c2f6c34e0eac12e394169844add88423211.png)
+![](http://engexptemp.jigsy.com/files/resized/84933/cropped/640;640;dc5bab8dc73d6aeca55c294c65c42988e44447d5.png)
