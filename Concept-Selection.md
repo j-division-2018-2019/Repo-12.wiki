@@ -79,7 +79,8 @@ Design No 4.| Objective | Score | Justifiction
 **+Score**||2|0|0|38|
 **-Score**||33|44|0|4|
 **TOTAL**||-31|-44|0|34|
-# Glass Box
+
+# Sub function Clustering
 ![](http://engexptemp.jigsy.com/files/images/47875788-12a1-4271-90a6-0244569c948c.jpg)
 
 ## **Idendified Sub Systems List:**
