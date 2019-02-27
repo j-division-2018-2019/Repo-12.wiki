@@ -61,7 +61,7 @@ Material Interaction|-|-|-
 Spatial Interaction|-|-|-
 
 **Explanation of sub system 3:** 
-Only Data flows from Sub system 3 to 1 & 2 sub systems, that is when the conveyor motor must stop and give the return signal to sensors and motor to start again.
+Only Data flows from Sub system 3 to 1 & 2, that is when the conveyor motor must stop and give the return signal to sensors and motor to start again.
 
 **Sub System 4:**
 
