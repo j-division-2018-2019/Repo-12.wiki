@@ -15,7 +15,6 @@
 ![](http://engexptemp.jigsy.com/files/resized/84860/cropped/640;640;66d70f66c01eb66e7e708b9ef7cd490d79d74cae.png)
 
 ## Design 3.  Slide Mechanism
-![](http://engexptemp.jigsy.com/files/resized/84861/cropped/640;640;a71eba2033d7ec7f0f4dd07ea551f66390a77e6f.png)
-
+![](http://engexptemp.jigsy.com/files/images/5f0cb7b7-894d-4ee0-898a-26ae86b6387e.jpeg)
 ## Design 4. Hydraulic Mechanism 
 ![](http://engexptemp.jigsy.com/files/resized/84859/cropped/640;640;cc8f7c2f6c34e0eac12e394169844add88423211.png)
