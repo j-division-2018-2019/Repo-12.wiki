@@ -81,7 +81,7 @@ Design No 4.| Objective | Score | Justifiction
 **TOTAL**||-31|-44|0|34|
 
 # Sub function Clustering
-![](http://engexptemp.jigsy.com/files/images/47875788-12a1-4271-90a6-0244569c948c.jpg)
+![flowchart final](https://user-images.githubusercontent.com/47071975/53543688-86b26380-3b49-11e9-8280-4a1c5be85909.jpg)
 
 ## **Idendified Sub Systems List:**
 **Sl.No**|**Sub System name**
