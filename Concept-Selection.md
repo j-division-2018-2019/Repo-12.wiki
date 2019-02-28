@@ -101,48 +101,37 @@ Spatial interaction: Geometrical dimensions, degrees of freedom, tolerances and 
 
 **Sub System 1:**
 
--|**Sub System 2**|**Sub System 3**|**Sub System 4**
--|-|-|-
-Energy Interaction|+|+|-
-Data Interaction|+|+|-
-Material Interaction|+|+|+
-Spatial Interaction|+|-|-
+-|**Sub System 2**|**Sub System 3**
+-|-|-
+Energy Interaction|+|+
+Data Interaction|+|+
+Material Interaction|+|+
+Spatial Interaction|-|-
 
 **Explanation of sub system 1:**
-Sub systems 1, 2 & 3  have energy interactions between them. Data flows from sub system 1 to 2 & 1 to 3, the data is stopping the movement of conveyor when the box is to be pushed, which and when the hydraulic must work. Box moves from sub system 1 to 2. Only sub system 2 is connected to sub system 1.
+Sub systems 1, 2 & 3  have energy interactions between them. Data flows from sub system 1 to 2 & 1 to 3, the data is stopping the movement of conveyor 1 when the box enters the sensing area, which and when the hydraulic must work. Box moves from sub system 1 to 2 & 3.
 
 **Sub System 2:**
 
--|**Sub System 1**|**Sub System 3**|**Sub System 4**
--|-|-|-
-Energy Interaction|+|-|+
-Data Interaction|+|+|+
-Material Interaction|-|+|-
-Spatial Interaction|-|-|+
+-|**Sub System 1**|**Sub System 3**
+-|-|-
+Energy Interaction|+|-
+Data Interaction|+|+
+Material Interaction|-|+
+Spatial Interaction|-|+
 
 **Explanation of sub system 2:**
-Energy flows between sub system 1 & 2, 2 & 4. Data flows from sub system 2 to all the other sub systems, because all the sub systems must work relatively as the box is sensed. Box flows from 2 to 3 sub system. There is connection between 2 and 4 sub systems.
+Energy flows between sub system 1 & 2. Data flows from sub system 2 to all the other sub systems, because all the sub systems must work relatively as the box is sensed. Box flows from 2 to 3 sub system. There is connection between 2 and 3 sub systems.
 
 **Sub System 3:**
 
--|**Sub System 1**|**Sub System 2**|**Sub System 4**
--|-|-|-
-Energy Interaction|-|-|-
-Data Interaction|+|+|-
-Material Interaction|-|-|-
-Spatial Interaction|-|-|-
+-|**Sub System 1**|**Sub System 2**
+-|-|-
+Energy Interaction|-|-
+Data Interaction|+|+
+Material Interaction|-|-
+Spatial Interaction|-|-
 
 **Explanation of sub system 3:** 
 Only Data flows from Sub system 3 to 1 & 2, that is when the conveyor motor must stop and give the return signal to sensors and motor to start again.
 
-**Sub System 4:**
-
--|**Sub System 1**|**Sub System 2**|**Sub System 3**
--|-|-|-
-Energy Interaction|-|-|-
-Data Interaction|-|+|-
-Material Interaction|-|-|-
-Spatial Interaction|-|-|-
-
-**Explanation of sub system 4:**
-Only data flows from Sub system 4 to 2, that is 10 boxes are sorted and the new set of boxes must be delivered.
