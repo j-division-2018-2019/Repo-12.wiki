@@ -1,4 +1,4 @@
-# Subsystem - 1
+# Subsystem - 1: FEEDING SYSTEM
 
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
 -|-|-|-|-|-
@@ -13,7 +13,7 @@
 9|Nuts|Iron|Tough, High strength|8-10|**-**
 10|Bolts|Iron|Tough, High strength|8-10|**-**
 
-# Subsystem - 2
+# Subsystem - 2: RECTANGULAR SORTING
 
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
 -|-|-|-|-|-
@@ -30,7 +30,7 @@
 11|Nuts|Iron|Tough, High strength|8-10|**-**
 12|Bolts|Iron|Tough, High strength|8-10|**-**
 
-# Subsystem - 3
+# Subsystem - 3: CIRCLE SORTING
 
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
 -|-|-|-|-|-
