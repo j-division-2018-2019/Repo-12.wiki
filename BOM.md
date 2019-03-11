@@ -2,9 +2,9 @@
 
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
 -|-|-|-|-|-
-1|Conveyer Stand|Acrylic sheet|Tough, High strength|1|Cutting and Bending
+1|Conveyer Stand|Acrylic sheet|Tough, High strength 20*5*0.5 cm|1|Cutting and Bending
 2|Conveyer Belt|Rubber sheet|40 cm long and 10 cm width with high strength and rough surface|1|Stiching
-3|DC geared Motor|**-**|12V, 10rpm|2|**-**
+3|DC geared Motor|**-**|12V, 60rpm|2|**-**
 4|Micro Controller|Arduino mega|AT2560|1|**-**
 5|RGB Sensor|**-**|Which senses colours like red, blue and green|1|**-**
 6|Relay|**-**|Supplies required power to DC Motor|1|**-**
@@ -15,16 +15,16 @@
 
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
 -|-|-|-|-|-
-1|Conveyer Stand|Acrylic sheet|Tough, High strength|1|Cutting and Bending
-2|Conveyer Belt|Rubber sheet|40 cm long and 10 cm width with high strength and rough surface|1|Stiching
-3|DC geared Motor|**-**|12V, 10rpm|2|**-**
+1|Conveyer Stand|Acrylic sheet|Tough, High strength 35*5*0.5 cm|1|Cutting and Bending
+2|Conveyer Belt|Rubber sheet|70 cm long and 10 cm width with high strength and rough surface|1|Stiching
+3|DC geared Motor|**-**|12V, 60rpm|2|**-**
 4|Micro Controller|Arduino mega|AT2560|1|**-**
 5|RGB Sensor|**-**|Which senses colours like red, blue and green|1|**-**
 6|Relay|**-**|Supplies required power to DC Motor|1|**-**
 7|Roller|Plastic|Which helps to move the conveyer belt|2|Cutting and Bending
 8|Washer|Acrylic sheet|Tough, High strength|8-10|Cutting
 9|IR Sensor|**-**|Which helps us to detect number of boxes that are passed from the cut-out|2|**-**
-10|Cut-Out|Acrylic Sheet|tough, high strength|2|Cutting and Bending
+10|Cut-Out|Acrylic Sheet|tough, high strength (13*15*1 cm)|2|Cutting and Bending
 
 # Subsystem - 3
 
@@ -32,6 +32,7 @@
 -|-|-|-|-|-
 1|Rack & Pinion||Tough, High strength|Laser Cutting
 2|Micro Controller|Arduino mega|AT2560|1|**-**
-3|DC geared Motor|**-**|12V, 10rpm|2|**-**
+3|DC geared Motor|**-**|12V, 60rpm|2|**-**
 4|Relay|**-**|Supplies required power to DC Motor|1|**-**
 5|IR Sensor|**-**|Which helps us to detect number of boxes that are passed from the cut-out|2|**-**
+6|Washer|Acrylic sheet|Tough, High strength|8-10|Cutting
