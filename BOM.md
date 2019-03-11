@@ -1,3 +1,5 @@
+# Subsystem - 1
+
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
 -|-|-|-|-|-
 1|Conveyer Stand|Acrylic sheet|Tough, High strength|1|Cutting and Bending
@@ -9,9 +11,7 @@
 7|Roller|Plastic|Which helps to move the conveyer belt|2|Cutting and Bending
 8|Washer|Acrylic sheet|Tough, High strength|8-10|Cutting
 
-
-
-
+# Subsystem - 2
 
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
 -|-|-|-|-|-
@@ -24,10 +24,9 @@
 7|Roller|Plastic|Which helps to move the conveyer belt|2|Cutting and Bending
 8|Washer|Acrylic sheet|Tough, High strength|8-10|Cutting
 9|IR Sensor|**-**|Which helps us to detect number of boxes that are passed from the cut-out|2|**-**
-10|Cut-Out|
+10|Cut-Out|Acrylic Sheet|tough, high strength|2|Cutting and Bending
 
-
-
+# Subsystem - 3
 
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
 -|-|-|-|-|-
