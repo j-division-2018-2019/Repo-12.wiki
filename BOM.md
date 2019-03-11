@@ -7,7 +7,7 @@
 3|DC geared Motor|**-**|12V, 60rpm|2|**-**
 4|Micro Controller|Arduino mega|AT2560|1|**-**
 5|RGB Sensor|**-**|Which senses colours like red, blue and green|1|**-**
-6|Relay|**-**|Supplies required power to DC Motor|1|**-**
+6|Relay|**-**|Supplies required power to DC Motor and Two channel relay|1|**-**
 7|Roller|Plastic|Which helps to move the conveyer belt|2|Cutting and Bending
 8|Washer|Acrylic sheet|Tough, High strength|8-10|Cutting
 9|Nuts|Iron|Tough, High strength|8-10|**-**
@@ -22,7 +22,7 @@
 3|DC geared Motor|**-**|12V, 60rpm|2|**-**
 4|Micro Controller|Arduino mega|AT2560|1|**-**
 5|RGB Sensor|**-**|Which senses colours like red, blue and green|1|**-**
-6|Relay|**-**|Supplies required power to DC Motor|1|**-**
+6|Relay|**-**|Supplies required power to DC Motor and Two channel relay|1|**-**
 7|IR Sensor|**-**|Which helps us to detect number of boxes that are passed from the cut-out|2|**-**
 8|Cut-Out|Acrylic Sheet|tough, high strength (13x15x1 cm)|2|Cutting and Bending
 9|Roller|Plastic|Which helps to move the conveyer belt|2|Cutting and Bending
@@ -37,7 +37,7 @@
 1|Rack & Pinion|Acrylic sheet or Fiber|Tough, High strength|2 pairs|Laser Cutting
 2|Micro Controller|Arduino mega|AT2560|1|**-**
 3|DC geared Motor|**-**|12V, 60rpm|2|**-**
-4|Relay|**-**|Supplies required power to DC Motor|1|**-**
+4|Relay|**-**|Supplies required power to DC Motor and Two channel relay|1|**-**
 5|IR Sensor|**-**|Which helps us to detect number of boxes that are passed from the cut-out|2|**-**
 6|Washer|Acrylic sheet|Tough, High strength|8-10|Cutting
 7|Nuts|Iron|Tough, High strength|8-10|**-**
