@@ -2,7 +2,7 @@
 ![ansar circuit](https://user-images.githubusercontent.com/47071975/54146490-12839400-4456-11e9-9cc7-e5aba76fc791.png)
 
 # Flow Chart
-![](![Flow 11 jpg](https://user-images.githubusercontent.com/47293502/54176771-21019800-44b6-11e9-9e69-16d19b036eff.png))
+![Flow 11 jpg](https://user-images.githubusercontent.com/47293502/54176771-21019800-44b6-11e9-9e69-16d19b036eff.png)
 
 # Bill of Material
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
