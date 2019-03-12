@@ -2,7 +2,7 @@
 ![kushal circuit](https://user-images.githubusercontent.com/47071975/54137293-66d14880-4443-11e9-8c2c-58c663fbd96e.png)
 
 # Flow Chart
-![](![Flow 3](https://user-images.githubusercontent.com/47293502/54176926-98372c00-44b6-11e9-8622-af6a97bfa03f.jpg))
+![Flow 3](https://user-images.githubusercontent.com/47293502/54176926-98372c00-44b6-11e9-8622-af6a97bfa03f.jpg)
 
 # Bill of Material
 **Sl.no**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication process if needed**
