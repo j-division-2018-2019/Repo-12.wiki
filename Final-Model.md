@@ -26,4 +26,7 @@
 # 3D MODEL
 ![2019-04-25 (1)](https://user-images.githubusercontent.com/47071975/56741881-51b13e80-6791-11e9-8368-8ae1e5b21311.png)
 
+![2019-04-25 (2)](https://user-images.githubusercontent.com/47071975/56742017-9e951500-6791-11e9-8385-76a0fe414a7a.png)
+
+
 
