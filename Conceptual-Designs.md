@@ -42,6 +42,5 @@
 ![5f0cb7b7-894d-4ee0-898a-26ae86b6387e](https://user-images.githubusercontent.com/47071975/57351716-93be8500-7180-11e9-9d06-b0a635f5f3bb.png)
 
 ## Design 4. Hydraulic Mechanism 
-![](http://engexptemp.jigsy.com/files/resized/84933/cropped/640;640;dc5bab8dc73d6aeca55c294c65c42988e44447d5.png)
-
+![1dfb7d4a-162c-47f1-a77c-9a87fddca1b5](https://user-images.githubusercontent.com/47071975/57351854-0596ce80-7181-11e9-8df8-0bdaef2c32c8.png)
 
