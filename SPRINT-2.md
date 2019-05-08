@@ -20,3 +20,6 @@
 10|Washer|Acrylic sheet|Tough, High strength|8-10|Cutting
 11|Nuts|Iron|Tough, High strength|8-10|**-**
 12|Bolts|Iron|Tough, High strength|8-10|**-**
+
+# Main Conveyor With Cut-Out
+![IMG_20190508_111146277](https://user-images.githubusercontent.com/47071975/57352663-b605d200-7183-11e9-84c5-0e50267deb13.jpg)
