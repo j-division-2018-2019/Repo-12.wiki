@@ -39,7 +39,7 @@
 ![7622506c-fe2f-4ec5-86c1-fd7576636adf](https://user-images.githubusercontent.com/47071975/57351664-62de5000-7180-11e9-8094-ff04a3bc9364.png)
 
 ## Design 3.  Slide Mechanism
-![](http://engexptemp.jigsy.com/files/images/5f0cb7b7-894d-4ee0-898a-26ae86b6387e.jpeg)
+![5f0cb7b7-894d-4ee0-898a-26ae86b6387e](https://user-images.githubusercontent.com/47071975/57351716-93be8500-7180-11e9-9d06-b0a635f5f3bb.png)
 
 ## Design 4. Hydraulic Mechanism 
 ![](http://engexptemp.jigsy.com/files/resized/84933/cropped/640;640;dc5bab8dc73d6aeca55c294c65c42988e44447d5.png)
