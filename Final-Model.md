@@ -23,6 +23,8 @@
 14|Nuts|Iron|Tough, High strength|25-30|**-**
 15|Bolts|Iron|Tough, High strength|25-30|**-**
 
+![IMG_20190508_113551214](https://user-images.githubusercontent.com/47071975/57353407-febe8a80-7185-11e9-8872-79a70568b0ff.jpg)
+
 # 3D MODEL
 ![2019-04-25 (1)](https://user-images.githubusercontent.com/47071975/56741881-51b13e80-6791-11e9-8368-8ae1e5b21311.png)
 
