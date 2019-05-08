@@ -16,3 +16,6 @@
 6|Washer|Acrylic sheet|Tough, High strength|8-10|Cutting
 7|Nuts|Iron|Tough, High strength|8-10|**-**
 8|Bolts|Iron|Tough, High strength|8-10|**-**
+
+# Rack and Pinion Mechanism
+![IMG_20190508_111052747](https://user-images.githubusercontent.com/47071975/57352769-febd8b00-7183-11e9-8294-ab10bd20bc70.jpg)
